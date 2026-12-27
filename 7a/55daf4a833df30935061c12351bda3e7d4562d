@@ -1,0 +1,19 @@
+index.html
+  s_93eeec2461b5e3::t_056a143c23712f 1-1148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7a55daf4a833df30935061c12351bda3e7d4562d",
+  "prompts": {},
+  "sessions": {
+    "s_93eeec2461b5e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b2a9-e7a4-7940-aa9f-43f28821ed5a",
+        "model": "keygate-primary/gpt-6.3-astra"
+      },
+      "human_author": "dengzhanyong <2657179843@qq.com>"
+    }
+  }
+}
